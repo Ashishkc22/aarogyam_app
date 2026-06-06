@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_marginTop="@dimen/_8sdp"
+    android:layout_height="wrap_content">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        app:strokeWidth="0dp"
+        android:layout_margin="2dp"
+        style="@style/Widget.Material3.CardView.Elevated"
+        app:cardBackgroundColor="@color/gray"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/_8sdp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="@dimen/_35sdp"
+                        app:strokeWidth="0dp"
+                        android:layout_height="@dimen/_35sdp">
+
+                        <ImageView
+                            android:id="@+id/imageView"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/logo"/>
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <TextView
+                        android:id="@+id/categoryTxtView"
+                        android:layout_width="0dp"
+                        android:layout_weight="100"
+                        android:layout_marginStart="@dimen/_8sdp"
+                        android:layout_height="wrap_content"
+                        android:text="Hospital"
+                        android:textAlignment="textStart"
+                        android:textSize="@dimen/_13sdp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/outfit_regular"/>
+
+                    <TextView
+                        android:id="@+id/uidTxtView"
+                        android:layout_width="0dp"
+                        android:layout_weight="100"
+                        android:layout_marginStart="@dimen/_5sdp"
+                        android:layout_height="wrap_content"
+                        android:text="H9866"
+                        android:textAlignment="center"
+                        android:textSize="@dimen/_13sdp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/outfit_regular"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/entityNameTxtView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Multiplex Hospital"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:textSize="@dimen/_14sdp"
+                    android:textColor="@color/green"
+                    android:fontFamily="@font/outfit_medium"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="@dimen/_4sdp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="@dimen/_16sdp"
+                        android:layout_height="@dimen/_16sdp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/baseline_location_on_24"/>
+
+                    <TextView
+                        android:id="@+id/addressTxtView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/_8sdp"
+                        android:text="Address, Pincode"
+                        android:textAlignment="textStart"
+                        android:textSize="@dimen/_13sdp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/outfit_regular"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/cityDistStateTxtView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="City, District, State"
+                    android:layout_marginTop="@dimen/_4sdp"
+                    android:textAlignment="textStart"
+                    android:textSize="@dimen/_13sdp"
+                    android:textColor="@color/black"
+                    android:fontFamily="@font/outfit_regular"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="@dimen/_4sdp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="@dimen/_16sdp"
+                        android:layout_height="@dimen/_16sdp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/baseline_call_24"/>
+
+                    <TextView
+                        android:id="@+id/numberTxtView"
+                        android:layout_width="wrap_content"
+                        android:layout_marginStart="@dimen/_8sdp"
+                        android:layout_height="wrap_content"
+                        android:text="Phone Number"
+                        android:textAlignment="textStart"
+                        android:textSize="@dimen/_13sdp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/outfit_regular"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/gray2"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/_8sdp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="60"
+                    android:gravity="center"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Discount\n%"
+                        android:textAlignment="center"
+                        android:textSize="@dimen/_13sdp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/outfit_regular"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="100"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/ipdDiscountTxtView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="IPD : 0%"
+                        android:textSize="@dimen/_13sdp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/outfit_regular"/>
+
+                    <TextView
+                        android:id="@+id/opdDiscountTxtView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="OPD : 0%"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:textSize="@dimen/_13sdp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/outfit_regular"/>
+
+                    <TextView
+                        android:id="@+id/medicineDiscountTxtView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Medicine : 0%"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:textSize="@dimen/_13sdp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/outfit_regular"/>
+
+                    <TextView
+                        android:id="@+id/diagnosticDiscountTxtView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Diagnostic : 0%"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:textSize="@dimen/_13sdp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/outfit_regular"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

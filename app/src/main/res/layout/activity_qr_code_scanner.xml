@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/main"
+    tools:context=".activities.ActQrCodeScanner">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:background="@color/black"
+        android:layout_height="match_parent">
+
+<!--        <com.budiyev.android.codescanner.CodeScannerView-->
+<!--            android:id="@+id/scannerView"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            app:autoFocusButtonColor="@android:color/white"-->
+<!--            app:autoFocusButtonVisible="false"-->
+<!--            app:flashButtonColor="@android:color/white"-->
+<!--            app:flashButtonVisible="false"-->
+<!--            app:frameColor="@android:color/white"-->
+<!--            app:frameCornersSize="50dp"-->
+<!--            app:frameCornersRadius="0dp"-->
+<!--            app:frameAspectRatioWidth="1"-->
+<!--            app:frameAspectRatioHeight="1"-->
+<!--            app:frameSize="0.75"-->
+<!--            app:frameThickness="2dp"-->
+<!--            app:frameVerticalBias="0.5"-->
+<!--            app:maskColor="#77000000"/>-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/closeBtn"
+                android:layout_width="@dimen/_23sdp"
+                android:layout_height="@dimen/_23sdp"
+                android:layout_margin="@dimen/_8sdp"
+                android:src="@drawable/baseline_close_24"
+                app:tint="@color/white"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:gravity="bottom"
+                android:orientation="vertical"
+                android:layout_marginBottom="@dimen/_15sdp"
+                android:layout_weight="100">
+
+                <androidx.core.widget.NestedScrollView
+                    android:layout_width="wrap_content"
+                    android:scrollbars="none"
+                    android:layout_height="wrap_content">
+
+                    <HorizontalScrollView
+                        android:layout_width="wrap_content"
+                        android:scrollbars="none"
+                        android:layout_height="wrap_content">
+
+                        <RelativeLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+
+                            <androidx.recyclerview.widget.RecyclerView
+                                android:id="@+id/recentsRecyclerView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"/>
+
+                        </RelativeLayout>
+
+                    </HorizontalScrollView>
+
+                </androidx.core.widget.NestedScrollView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingStart="@dimen/_8sdp"
+                android:paddingEnd="@dimen/_8sdp"
+                android:paddingTop="@dimen/_8sdp"
+                android:layout_marginBottom="@dimen/_23sdp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/selectVideoBtn"
+                    android:layout_width="0dp"
+                    android:layout_weight="100"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/galleryBtn"
+                        android:layout_width="@dimen/_23sdp"
+                        android:layout_height="@dimen/_23sdp"
+                        android:contentDescription="on"
+                        android:src="@drawable/baseline_photo_library_24" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Photos"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/_11sdp"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:fontFamily="@font/outfit_medium"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical|end"
+                    android:layout_weight="100">
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <LinearLayout
+                        android:id="@+id/takePhotoBtn"
+                        android:layout_width="@dimen/_50sdp"
+                        android:layout_height="@dimen/_50sdp"
+                        android:gravity="center"
+                        android:visibility="invisible">
+
+                        <ImageView
+                            android:id="@+id/takePhotoImageView"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            app:tint="@color/white"
+                            android:src="@drawable/take_photo_btn"
+                            android:visibility="visible"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical|end"
+                    android:layout_weight="100">
+
+                    <ImageView
+                        android:id="@+id/flipCamera"
+                        android:layout_width="@dimen/_23sdp"
+                        android:layout_height="@dimen/_23sdp"
+                        android:src="@drawable/baseline_flip_camera_android_24" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_weight="100">
+
+                    <ImageView
+                        android:id="@+id/flashBtn"
+                        android:layout_width="@dimen/_23sdp"
+                        android:layout_height="@dimen/_23sdp"
+                        android:contentDescription="off"
+                        android:src="@drawable/baseline_flash_off_24"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</FrameLayout>

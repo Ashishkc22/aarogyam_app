@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".fragments.leaderboard.FragmentLeaderboard">
+
+    <com.google.android.material.button.MaterialButtonToggleGroup
+        android:id="@+id/toggleGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:selectionRequired="true"
+        app:singleSelection="true"
+        android:layout_marginTop="10dp"
+        app:checkedButton="@id/btnMyTeam"
+        android:gravity="center">
+
+        <Button
+            style="?attr/materialButtonOutlinedStyle"
+            android:id="@+id/btnOtherTeams"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/other_teams" />
+
+        <Button
+            style="?attr/materialButtonOutlinedStyle"
+            android:id="@+id/btnMyTeam"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/my_team" />
+
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+    <com.aarogyam7r.test.views.NestedScrollableHost
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.aarogyam7r.test.helpers.CustomViewPager
+            android:id="@+id/viewPager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+    </com.aarogyam7r.test.views.NestedScrollableHost>
+
+</LinearLayout>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "539058376984",
+    "project_id": "aarogyam7r-96fb2",
+    "storage_bucket": "aarogyam7r-96fb2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:539058376984:android:e0c986e03dc27145c1ce6d",
+        "android_client_info": {
+          "package_name": "com.aarogyam7r.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1SspfZ6UzUYGx360Mpbzs7BmKY8YXEec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:539058376984:android:2a33d583a8c781e4c1ce6d",
+        "android_client_info": {
+          "package_name": "com.aarogyam7r.test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1SspfZ6UzUYGx360Mpbzs7BmKY8YXEec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

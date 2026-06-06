@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="AspectRatioImageView">
+        <attr name="aspectRatio" format="float" />
+        <attr name="aspectRatioEnabled" format="boolean" />
+        <attr name="dominantMeasurement">
+            <enum name="width" value="0" />
+            <enum name="height" value="1" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="PrimaryTextField">
+        <attr name="android:hint" format="string" />
+        <attr name="android:inputType"/>
+        <attr name="startIconDrawable" />
+        <attr name="ptf_readOnly" format="boolean" />
+        <attr name="ptf_lines" format="integer" />
+        <attr name="ptf_maxLength" format="integer" />
+        <attr name="android:imeOptions" />
+        <attr name="ptf_enabled" format="boolean" />
+        <attr name="endIconMode" />
+    </declare-styleable>
+
+    <declare-styleable name="PrimaryDropdown">
+        <attr name="android:hint" format="string" />
+        <attr name="android:inputType"/>
+        <attr name="startIconDrawable" />
+        <attr name="simpleItems" />
+        <attr name="pd_allowManualInput" format="boolean" />
+        <attr name="pd_enabled" format="boolean" />
+    </declare-styleable>
+</resources>

@@ -1,0 +1,181 @@
+<resources>
+    <string name="app_name">7RogyamV2</string>
+    <string name="welcome">Welcome!</string>
+    <string name="sign_in_to_continue">Sign in to continue</string>
+    <string name="mobile_no">Mobile no.</string>
+    <string name="password">Password</string>
+    <string name="login">LOGIN</string>
+    <string name="full_name">Full Name</string>
+    <string name="full_name_required">Full Name<font color='#FF0000'>*</font></string>
+    <string name="whatsapp_no">Whatsapp no.</string>
+    <string name="register_now">Register Now</string>
+    <string name="don_t_have_an_account">Don\'t have an account?</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="team_leader_id">Team Leader ID</string>
+    <string name="register">REGISTER</string>
+    <string name="error_msg">Something went wrong!</string>
+
+    <string name="registerAgreeTxt">I agree to <a href="https://7rogyam.com/privacy-policy">Privacy Policy</a> and <a href="https://7rogyam.com/TnC">Terms &amp; Conditions</a></string>
+    <string name="fe_name_loading">FE Name: Loading...</string>
+    <string name="fe_id_loading">FE ID: Loading...</string>
+    <string name="tl_name_loading">TL Name: Loading...</string>
+    <string name="verify">Verify</string>
+    <string name="verified">Verified</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="leader_board">Leader Board</string>
+    <string name="card">Card</string>
+    <string name="hospital">Hospital</string>
+    <string name="year_of_birth">Year of birth</string>
+    <string name="year_of_birth_required">Year of birth<font color='#FF0000'>*</font></string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="other">Other</string>
+    <string name="address">Address</string>
+    <string name="state">State</string>
+    <string name="district">District</string>
+    <string name="village">Village</string>
+    <string name="city">City</string>
+    <string name="gram_panchayat">Gram Panchayat</string>
+    <string name="janpad_panchayat">Janpad Panchayat</string>
+    <string name="enter_city">Enter Area Name (Optional)</string>
+    <string name="father_husband_name">Father/Husband Name</string>
+    <string name="father_husband_name_required">Father/Husband Name<font color='#FF0000'>*</font></string>
+    <string name="token_no">Token No.</string>
+    <string name="tokenNo">tokenNo</string>
+    <string name="total">Total -</string>
+    <string name="delivered">Delivered</string>
+    <string name="search_by_name_mobile_no_uid">Search By Name,Mobile No., UID</string>
+    <string name="_7r_healthcare_pvt_limited">© 7Rogyam Healthcare Pvt. Limited</string>
+
+    <string name="failed_to_load_more_data">Failed to load more data.</string>
+    <string name="try_again">Try again</string>
+
+    <string name="cardCallLimit">100000</string>
+    <string name="add_new_card">Add New Card</string>
+    <string name="scan_qr">Scan Qr</string>
+    <string name="scroll_to_top">Scroll to top</string>
+    <string name="abha_id">ABHA id</string>
+    <string name="plus_additional_details">+ Additional Details</string>
+    <string name="minus_additional_details">- Additional Details</string>
+    <string name="relation">Relation</string>
+    <string name="relation_required">Relation*</string>
+    <string name="close">Close</string>
+    <string name="add_note">Add Note</string>
+    <string name="note">Note</string>
+    <string name="pwd_discount">PWD (if disabled) 30% discount</string>
+    <string name="full_extra_discount">Full - 10% Extra discount</string>
+    <string name="partial_minimum_temp">Partial - Minimum %s</string>
+    <string name="currency_symbol">₹</string>
+    <string name="edit_card">Edit Card</string>
+    <string name="add_card">Add Card</string>
+    <string name="mobile_no_required">Mobile no.<font color='#FF0000'>*</font></string>
+    <string name="save_amp_print_receipt"><![CDATA[Save & Print Receipt]]></string>
+    <string name="copy_number">Copy Number</string>
+    <string name="emergency_contact_no">Emergency Contact No.</string>
+    <string name="emergency_contact_no_required">Emergency Contact No.<font color='#FF0000'>*</font></string>
+    <string name="card_activated">Card Activated</string>
+    <string name="card_status_updated">Card status updated</string>
+    <string name="download_image">Download Image</string>
+    <string name="download_pdf">Download PDF</string>
+    <string name="image_saved_successfully">Image saved successfully</string>
+    <string name="pdf_saved_successfully">Pdf saved successfully</string>
+    <string name="something_went_wrong">Something went wrong!</string>
+    <string name="designation_loading">Designation: Loading...</string>
+    <string name="other_teams">Other Teams</string>
+    <string name="my_team">My Team</string>
+    <string name="switch_to_tl_mode">Switch to TL Mode</string>
+    <string name="discard">Discard</string>
+    <string name="received">Received</string>
+    <string name="pending">Pending</string>
+    <string name="all">All</string>
+    <string name="no_data_found">No Data Found!</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="email_address">Email Address</string>
+    <string name="get_otp">Get OTP</string>
+    <string name="enter_valid_email_address_to_proceed">Enter valid email address to proceed</string>
+    <string name="verification_code_sent">Verification Code Sent</string>
+    <string name="get_code">Get Code</string>
+    <string name="enter_code">Enter Code</string>
+    <string name="enter_verification_code_to_proceed">Enter verification code to proceed</string>
+    <string name="enter_verification_code_sent_to">Enter verification code sent to %1$s</string>
+    <string name="create_new_password">Create New Password</string>
+    <string name="enter_new_password">Enter new password</string>
+    <string name="confirm_new_password">Confirm new password</string>
+    <string name="change_password">Change Password</string>
+    <string name="confirm_password_do_not_match">Confirm password does not match</string>
+    <string name="password_should_be_at_least_8_digits_long">Password must be at least 8-digits long</string>
+    <string name="code_verified_successfully">Code verified successfully</string>
+    <string name="approve">Approve</string>
+    <string name="remaining_template">Remaining #%1$s</string>
+    <string name="discard_reason">Discard Reason</string>
+    <string name="fix_photo">Fix Photo</string>
+    <string name="fix_f_h_name">Fix F/H Name</string>
+    <string name="fix_mobile_no">Fix Mobile No.</string>
+    <string name="select_at_least_one_reason_to_proceed">Select at least one reason to proceed</string>
+    <string name="success">Success</string>
+    <string name="facebook">Facebook</string>
+    <string name="instagram">Instagram</string>
+    <string name="twitter">Twitter</string>
+    <string name="telegram">Telegram</string>
+    <string name="tehsil">Tehsil</string>
+    <string name="pincode_optional">Pincode (Optional)</string>
+    <string name="account_created_successfully">Account created successfully!</string>
+    <string name="documents_submitted_for_verification">Documents submitted for verification</string>
+    <string name="our_experts_are_verifying_the_documents">• Our experts are verifying the documents</string>
+    <string name="after_verification_you_will_be_notified_by_whatsapp">• After verification, you will be notified by Whatsapp</string>
+
+    <string-array name="verificationIdOptionList">
+
+        <item>Aadhaar</item>
+        <item>Voter Id</item>
+        <item>Other</item>
+
+    </string-array>
+
+    <string-array name="userVerificationIdOptionList">
+
+        <item>Aadhaar</item>
+        <item>Voter Id</item>
+
+    </string-array>
+
+    <string-array name="hospitalCategoryList">
+
+        <item>Hospital</item>
+        <item>Medical</item>
+        <item>Diagnostic Center</item>
+
+    </string-array>
+
+    <string-array name="doctorSpecializationList">
+
+        <item>Dentist</item>
+        <item>Neurologist</item>
+        <item>Cardiologist</item>
+        <item>Dermatologist</item>
+        <item>Gastroenterologist</item>
+        <item>Gynecologist</item>
+        <item>Nephrologist</item>
+        <item>Oncologist</item>
+        <item>Psychiatrist</item>
+        <item>Urologist</item>
+        <item>Physiotherapist</item>
+        <item>Otolaryngologist</item>
+
+    </string-array>
+
+    <string-array name="bloodGroupList">
+
+        <item>O+</item>
+        <item>O-</item>
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+
+    </string-array>
+
+</resources>

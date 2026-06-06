@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/myIdCard_item"
+        android:icon="@drawable/id_card_icon"
+        android:title="My ID Card"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/updateProfile_item"
+        android:icon="@drawable/baseline_edit_note_24"
+        android:title="Update Profile"
+        android:visible="false"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/permanentLocation_item"
+        android:icon="@drawable/baseline_edit_location_alt_24"
+        android:title="Permanent Set Location"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/updateReceivedStatus_item"
+        android:icon="@drawable/baseline_update_24"
+        android:title="Update Received Status"
+        android:checkable="true"/>
+<!--    <item-->
+<!--        android:id="@+id/telegran_item"-->
+<!--        android:icon="@drawable/telegram"-->
+<!--        android:title="Join Us On Telegram"-->
+<!--        android:iconTint="@color/telegram_blue"-->
+<!--        android:checkable="true"/>-->
+    <item
+        android:id="@+id/videos_item"
+        android:icon="@drawable/youtube"
+        android:title="Training Videos"
+        android:iconTint="@color/youtube_red"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/callSupport_item"
+        android:icon="@drawable/baseline_call_24"
+        android:title="Call Support"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/whatsapp_item"
+        android:icon="@drawable/whatsapp"
+        android:title="Whatsapp Support"
+        android:checkable="true"/>
+<!--    <item-->
+<!--        android:id="@+id/facebook_item"-->
+<!--        android:icon="@drawable/facebook_icon"-->
+<!--        android:title="Facebook"-->
+<!--        android:checkable="true"/>-->
+<!--    <item-->
+<!--        android:id="@+id/instagram_item"-->
+<!--        android:icon="@drawable/instagram_icon"-->
+<!--        android:title="Instagram"-->
+<!--        android:checkable="true"/>-->
+<!--    <item-->
+<!--        android:id="@+id/x_twitter_item"-->
+<!--        android:icon="@drawable/x_twitter_icon"-->
+<!--        android:title="Follow us on X"-->
+<!--        android:checkable="true"/>-->
+    <item
+        android:id="@+id/update_app_item"
+        android:icon="@drawable/baseline_security_update_24"
+        android:title="Update App"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/logout_item"
+        android:icon="@drawable/baseline_logout_24"
+        android:title="Logout"
+        android:checkable="true"/>
+</menu>

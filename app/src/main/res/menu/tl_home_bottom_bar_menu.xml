@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/all_btn"
+        android:icon="@drawable/baseline_apps_24"
+        android:title="@string/all"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/pending_btn"
+        android:icon="@drawable/baseline_access_time_24"
+        android:title="@string/pending"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/received_btn"
+        android:icon="@drawable/baseline_mobile_friendly_24"
+        android:title="@string/received"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/delivered_btn"
+        android:icon="@drawable/baseline_delivery_dining_24"
+        android:title="@string/delivered"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/discard_btn"
+        android:icon="@drawable/baseline_report_gmailerrorred_24"
+        android:title="@string/discard"
+        android:checkable="true"/>
+
+</menu>

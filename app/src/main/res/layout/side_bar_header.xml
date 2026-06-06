@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:background="@color/primary"
+    android:padding="@dimen/_12sdp"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tlIdTxtView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TL ID: Loading..."
+        android:textSize="@dimen/_11sdp"
+        android:visibility="gone"
+        android:fontFamily="@font/outfit_regular"
+        android:textColor="@color/white"/>
+
+    <TextView
+        android:id="@+id/feNameTxtView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/fe_name_loading"
+        android:textSize="@dimen/_11sdp"
+        android:layout_marginTop="@dimen/_6sdp"
+        android:fontFamily="@font/outfit_regular"
+        android:textColor="@color/white"/>
+
+    <TextView
+        android:id="@+id/tvDesignation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/designation_loading"
+        android:layout_marginTop="@dimen/_6sdp"
+        android:textSize="@dimen/_11sdp"
+        android:fontFamily="@font/outfit_regular"
+        android:textColor="@color/white"/>
+
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/btnSwitchToTLMode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:enabled="false"
+        android:textColor="@color/white"
+        app:trackTint="@color/switch_track_color_selector"
+        app:thumbTint="@color/switch_thumb_color_selector"
+        android:fontFamily="@font/outfit_medium"
+        android:text="@string/switch_to_tl_mode" />
+
+    <TextView
+        android:id="@+id/tlNameTxtView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tl_name_loading"
+        android:layout_marginTop="@dimen/_6sdp"
+        android:textSize="@dimen/_11sdp"
+        android:fontFamily="@font/outfit_regular"
+        android:textColor="@color/white"/>
+
+    <TextView
+        android:id="@+id/mobileNoTxtView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Loading..."
+        android:layout_marginTop="@dimen/_6sdp"
+        android:textSize="@dimen/_11sdp"
+        android:drawablePadding="5dp"
+        android:drawableStart="@drawable/baseline_phone_android_24"
+        android:fontFamily="@font/outfit_regular"
+        android:textColor="@color/white"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_6sdp"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="@dimen/_15sdp"
+            android:layout_height="@dimen/_15sdp"
+            app:tint="@color/white"
+            android:src="@drawable/baseline_location_on_24"/>
+
+        <TextView
+            android:id="@+id/locationTxtView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Loading..."
+            android:textSize="@dimen/_11sdp"
+            android:layout_marginStart="@dimen/_4sdp"
+            android:fontFamily="@font/outfit_regular"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status:"
+            android:textSize="18sp"
+            android:fontFamily="@font/outfit_semibold"
+            android:textColor="@color/white"
+            android:layout_marginEnd="8dp"
+            android:textStyle="italic" />
+
+        <TextView
+            android:id="@+id/verifiedOrNotTxtView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Loading..."
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp"
+            android:background="@drawable/btn_round"
+            android:backgroundTint="@color/white"
+            android:fontFamily="@font/outfit_semibold"
+            android:textColor="@color/green"/>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="100" />
+
+        <ImageView
+            android:id="@+id/refreshBtn"
+            android:layout_width="@dimen/_17sdp"
+            android:layout_height="@dimen/_17sdp"
+            app:tint="@color/white"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:src="@drawable/baseline_refresh_24"/>
+
+    </LinearLayout>
+
+</LinearLayout>

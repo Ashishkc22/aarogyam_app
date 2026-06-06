@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_marginBottom="1dp"
+    android:layout_height="wrap_content">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/mainCardView"
+        android:layout_width="match_parent"
+        app:strokeWidth="0dp"
+        app:cardCornerRadius="0dp"
+        android:foreground="?attr/selectableItemBackground"
+        style="@style/Widget.Material3.CardView.Elevated"
+        app:cardBackgroundColor="@color/gray"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/_8sdp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvName"
+                android:layout_width="0dp"
+                android:layout_weight="90"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:fontFamily="@font/outfit_regular"
+                android:textSize="@dimen/_11sdp"
+                android:text="Harsh Saini"/>
+
+            <TextView
+                android:id="@+id/tvYob"
+                android:layout_width="0dp"
+                android:layout_weight="40"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:fontFamily="@font/outfit_regular"
+                android:textSize="@dimen/_11sdp"
+                android:text="2022"/>
+
+            <TextView
+                android:id="@+id/tvGender"
+                android:layout_width="0dp"
+                android:layout_weight="70"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textAlignment="center"
+                android:fontFamily="@font/outfit_regular"
+                android:textSize="@dimen/_11sdp"
+                android:text="Female"/>
+
+            <TextView
+                android:id="@+id/tvRelation"
+                android:layout_width="0dp"
+                android:layout_weight="100"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textAlignment="center"
+                android:fontFamily="@font/outfit_regular"
+                android:textSize="@dimen/_11sdp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:text="Daughter in law"/>
+
+            <ImageView
+                android:layout_width="@dimen/_17sdp"
+                android:layout_height="@dimen/_17sdp"
+                android:layout_marginEnd="5dp"
+                android:importantForAccessibility="no"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/round_drag_handle_24" />
+
+            <ImageView
+                android:id="@+id/btnDelete"
+                android:layout_width="@dimen/_17sdp"
+                android:layout_height="@dimen/_17sdp"
+                android:contentDescription="@string/close"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/baseline_close_24" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

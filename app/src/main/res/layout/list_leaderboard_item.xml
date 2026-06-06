@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/topLayout"
+    android:background="#FAFAD2"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:paddingVertical="@dimen/_4sdp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/rankTxtView"
+            android:layout_width="@dimen/_23sdp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:gravity="center"
+            android:text="Rank"
+            android:visibility="visible"
+            android:textSize="@dimen/_10sdp">
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/nameTxtView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Name"
+            android:textSize="@dimen/_10sdp">
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/locationTxtView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Location"
+            android:textSize="@dimen/_10sdp">
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/scoreTxtView"
+            android:layout_width="@dimen/_28sdp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Score"
+            android:textSize="@dimen/_10sdp">
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/ratioTxtView"
+            android:layout_width="@dimen/_24sdp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:gravity="center"
+            android:text="Ratio"
+            android:textSize="@dimen/_10sdp">
+
+        </TextView>
+
+        <ImageView
+            android:id="@+id/img_delete"
+            android:visibility="gone"
+            android:layout_width="25sp"
+            android:layout_marginEnd="2sp"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            android:layout_height="25sp">
+
+        </ImageView>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="1sp"
+        android:background="@color/grey_light"
+        android:orientation="horizontal" />
+</LinearLayout>

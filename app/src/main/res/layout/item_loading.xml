@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:padding="15dp"
+    android:orientation="vertical">
+
+    <com.sn.lib.NestedProgress
+        android:id="@+id/progressBar"
+        android:layout_width="@dimen/_60sdp"
+        android:layout_height="@dimen/_60sdp"
+        app:innerAnimInterpolator="linear"
+        android:layout_gravity="center"
+        app:innerLoaderColor="@color/black"
+        app:outerLoaderColor="@color/primary"
+        app:outerAnimInterpolator="overshoot"
+        app:outerLoaderAnimDuration="1500" />
+
+</LinearLayout>

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".fragments.location.LocationSetFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <include
+            android:id="@+id/errorView"
+            android:visibility="gone"
+            layout="@layout/item_error" />
+
+        <include
+            android:id="@+id/loadingView"
+            android:visibility="gone"
+            layout="@layout/item_loading" />
+
+        <LinearLayout
+            android:id="@+id/mainLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.aarogyam7r.test.views.PrimaryDropdown
+                android:id="@+id/etDistrict"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:pd_enabled="false"
+                android:hint="@string/district" />
+
+            <Space
+                android:layout_width="wrap_content"
+                android:layout_height="10dp" />
+
+            <com.aarogyam7r.test.views.PrimaryDropdown
+                android:id="@+id/etJanpadPanchayat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:pd_enabled="false"
+                android:hint="@string/janpad_panchayat" />
+
+            <Space
+                android:layout_width="wrap_content"
+                android:layout_height="10dp" />
+
+            <RadioGroup
+                android:id="@+id/rgLocationType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:checkedButton="@id/radioVillage"
+                android:orientation="horizontal">
+
+                <com.google.android.material.radiobutton.MaterialRadioButton
+                    android:id="@+id/radioVillage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/village" />
+
+                <com.google.android.material.radiobutton.MaterialRadioButton
+                    android:id="@+id/radioCity"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    android:text="@string/city" />
+
+            </RadioGroup>
+
+            <com.aarogyam7r.test.views.PrimaryDropdown
+                android:id="@+id/etGramPanchayat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:pd_enabled="false"
+                android:layout_marginTop="10dp"
+                android:hint="@string/gram_panchayat" />
+
+            <com.aarogyam7r.test.views.PrimaryTextField
+                android:id="@+id/etArea"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:hint="@string/enter_city" />
+
+            <Space
+                android:layout_width="wrap_content"
+                android:layout_height="10dp" />
+
+            <com.aarogyam7r.test.views.PrimaryDropdown
+                android:id="@+id/etTehsil"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:pd_enabled="false"
+                android:hint="@string/tehsil" />
+
+            <Space
+                android:layout_width="wrap_content"
+                android:layout_height="10dp" />
+
+            <com.aarogyam7r.test.views.PrimaryTextField
+                android:id="@+id/etPincode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:hint="@string/pincode_optional" />
+
+            <LinearLayout
+                android:id="@+id/llIsInVillage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="100"
+                    android:layout_height="wrap_content"
+                    android:padding="8dp"
+                    android:text="क्या आप गांव में उपलब्ध है?"
+                    android:fontFamily="@font/outfit_regular"
+                    android:textColor="@color/hint_text_color"
+                    android:textSize="@dimen/_13sdp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/_4sdp"
+                    android:fontFamily="@font/outfit_regular"
+                    android:textSize="@dimen/_11sdp"
+                    android:text="No" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchIsInVillage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="false"
+                    app:thumbTint="@color/white"
+                    android:text="" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:fontFamily="@font/outfit_regular"
+                    android:textSize="@dimen/_11sdp"
+                    android:text="Yes" />
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/submitBtn"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="SUBMIT"
+                android:background="@drawable/btn_round"
+                android:fontFamily="@font/outfit_semibold"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_13sdp"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

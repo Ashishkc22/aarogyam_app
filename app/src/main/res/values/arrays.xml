@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="relations">
+        <item>Father</item>
+        <item>Mother</item>
+        <item>Son</item>
+        <item>Daughter</item>
+        <item>Husband</item>
+        <item>Wife</item>
+        <item>Daughter in law</item>
+    </string-array>
+
+    <string-array name="card_plans_validity">
+        <item>1 year</item>
+        <item>2 year</item>
+    </string-array>
+
+</resources>

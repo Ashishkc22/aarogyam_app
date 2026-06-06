@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_marginBottom="@dimen/_4sdp"
+    android:layout_height="wrap_content">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        app:strokeWidth="0dp"
+        android:layout_margin="2dp"
+        style="@style/Widget.Material3.CardView.Elevated"
+        app:cardBackgroundColor="@color/gray"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/_8sdp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/drNameTxtView"
+                android:layout_width="0dp"
+                android:layout_weight="100"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:fontFamily="@font/outfit_regular"
+                android:textSize="@dimen/_11sdp"
+                android:text="Harsh Saini"/>
+
+            <TextView
+                android:id="@+id/drRoleTxtView"
+                android:layout_width="0dp"
+                android:layout_weight="100"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:fontFamily="@font/outfit_regular"
+                android:textSize="@dimen/_11sdp"
+                android:text="Harsh Saini"/>
+
+            <TextView
+                android:id="@+id/drExperienceTxtView"
+                android:layout_width="0dp"
+                android:layout_weight="25"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textAlignment="center"
+                android:fontFamily="@font/outfit_regular"
+                android:textSize="@dimen/_11sdp"
+                android:text="55"/>
+
+            <TextView
+                android:id="@+id/drStayTxtView"
+                android:layout_width="0dp"
+                android:layout_weight="50"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textAlignment="center"
+                android:fontFamily="@font/outfit_regular"
+                android:textSize="@dimen/_11sdp"
+                android:text="Stay"/>
+
+            <ImageView
+                android:id="@+id/deleteBtn"
+                android:layout_width="@dimen/_17sdp"
+                android:layout_height="@dimen/_17sdp"
+                android:src="@drawable/baseline_close_24" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>
